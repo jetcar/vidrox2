@@ -37,6 +37,22 @@ jobs:
       - name: Generate Xcode project
         run: xcodegen generate --spec ios/project.yml
 
+      - name: Select available iPhone simulator
+        id: simulator
+        shell: bash
+        run: |
+          SIMULATOR_ID=$(xcrun simctl list devices available --json | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devices"]
+          for runtime in sorted(devices, reverse=True):
+              for device in devices[runtime]:
+                  if device["name"].startswith("iPhone"):
+                      print(device["udid"])
+                      raise SystemExit(0)
+          raise SystemExit("No available iPhone simulator found")
+          ')
+          echo "id=${SIMULATOR_ID}" >> "${GITHUB_OUTPUT}"
+
       - name: Run iOS simulator tests
         run: |
           xcodebuild \
@@ -44,7 +60,7 @@ jobs:
             -scheme VidroX \
             -configuration Debug \
             -sdk iphonesimulator \
-            -destination 'platform=iOS Simulator,name=iPhone 16 Pro,OS=latest' \
+            -destination 'platform=iOS Simulator,id=${{ steps.simulator.outputs.id }}' \
             -derivedDataPath build/ios-simulator \
             CODE_SIGNING_ALLOWED=NO \
             test

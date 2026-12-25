@@ -13,8 +13,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawingPadding
-import androidx.compose.foundation.background
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -83,7 +81,6 @@ fun YoutubeWV(youtubeVM: YoutubeVM = viewModel()) {
     val pageChromeClient = rememberWebChromeClient(context) { progress ->
         loadingProgress = progress
     }
-    val remoteStatus = remember { mutableStateOf("запуск…") }
     val remoteDispatcher = remember {
         WebViewRemoteDispatcher(
             webViewProvider = { webViewRef.value },
@@ -190,7 +187,7 @@ fun YoutubeWV(youtubeVM: YoutubeVM = viewModel()) {
             remoteServer = RemoteControlServer(
                 context = context,
                 onCommand = remoteDispatcher::dispatch,
-                onStatus = { status -> activity.runOnUiThread { remoteStatus.value = status } },
+                onStatus = {},
             ).also(RemoteControlServer::start)
         }
 
@@ -369,18 +366,5 @@ fun YoutubeWV(youtubeVM: YoutubeVM = viewModel()) {
                 onRefresh = refreshContent,
             )
         }
-
-
-        Text(
-            text = "Пульт по Wi‑Fi • ${remoteStatus.value}",
-            modifier = Modifier
-                .align(Alignment.TopStart)
-                .safeDrawingPadding()
-                .padding(NAV_PAD_PADDING)
-                .background(Color.Black.copy(alpha = 0.72f))
-                .padding(horizontal = 12.dp, vertical = 8.dp),
-            color = Color.White,
-            fontSize = 16.sp,
-        )
     }
 }

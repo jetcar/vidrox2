@@ -1,17 +1,17 @@
 # Graph Report - vidrox  (2026-12-25)
 
 ## Corpus Check
-- 82 files · ~37,433 words
+- 82 files · ~37,821 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 19 file(s) not represented in the graph (top: .xml 8, (none) 4, .properties 2)
+- Unclassified: 18 file(s) not represented in the graph (top: .xml 8, (none) 4, .properties 2)
 
 ## Summary
-- 910 nodes · 1652 edges · 57 communities (33 shown, 24 thin omitted)
+- 910 nodes · 1653 edges · 63 communities (35 shown, 28 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 67 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `dc99a981`
+- Built from commit: `7317c5f8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,11 +19,11 @@
 - WebViewModel
 - YoutubeWVWebViewSupport.kt
 - raw/userscripts.js
-- ClientError
+- SponsorBlockClient
 - DownloaderVM.kt
 - scripts
 - capture.mjs
-- ContentView
+- .body
 - assets/userscripts.js
 - remote/MainActivity.kt
 - Foundation
@@ -51,15 +51,21 @@
 - RemoteKey
 - manageUpdate.kt
 - .addUserScript
-- XCTestCase
-- .body
+- SwiftUI
+- YoutubeWV
+- WebViewClient
 - analyze.mjs
 - Specification: VidroX Remote Protocol
 - Specification: VidroX Remote for Android
 - package.json
 - CAPABILITY-MAP-android-remote.md
+- ClientError
+- NetworkCallback
 - adblock.test.mjs
+- .shouldInterceptRequest
 - save-storage-state.mjs
+- Specification: Android VidroX Receiver
+- readRaw
 
 ## God Nodes (most connected - your core abstractions)
 1. `WebViewModel` - 28 edges
@@ -78,33 +84,25 @@
   SPEC-android-receiver.md → app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt
 - `YouTubeBrowser()` --calls--> `WebChromeClient`  [EXTRACTED]
   remote/src/main/java/com/jetcar/vidrox/remote/YouTubeBrowser.kt → app/src/main/java/com/jetcar/vidrox/utils/managePerms.kt
+- `.body` --calls--> `ContentView`  [INFERRED]
+  ios/VidroX/App/VidroXApp.swift → ios/VidroX/App/ContentView.swift
 - `ControlButton()` --references--> `RemoteAction`  [EXTRACTED]
   remote/src/main/java/com/jetcar/vidrox/remote/MainActivity.kt → remote-core/src/main/kotlin/com/jetcar/vidrox/remote/core/RemoteProtocol.kt
 - `YoutubeWV()` --calls--> `SplashLoading()`  [INFERRED]
   app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt → app/src/main/java/com/jetcar/vidrox/ui/screens/SplashLoading.kt
-- `YoutubeWV()` --calls--> `DirectionPadOverlay()`  [INFERRED]
-  app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt → app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVOverlays.kt
 
 ## Import Cycles
 - None detected.
 
-## Communities (57 total, 24 thin omitted)
+## Communities (63 total, 28 thin omitted)
 
 ### Community 0 - "WebViewModel"
-Cohesion: 0.17
+Cohesion: 0.20
 Nodes (3): WebViewModel, .versionLabel, WebViewModelTests
-
-### Community 1 - "YoutubeWVWebViewSupport.kt"
-Cohesion: 0.05
-Nodes (22): WebViewRemoteDispatcher, YoutubeWV(), NetworkCallback, configureCookies(), configureFocusAndTouch(), configureScale(), configureWebSettings(), createLoggingWebViewClient() (+14 more)
 
 ### Community 2 - "raw/userscripts.js"
 Cohesion: 0.08
 Nodes (28): addMenuButton(), applyShortsHidingCSS(), captureAdRangesFromPlayerResponse(), collectDeclaredAdRanges(), customAction(), execute_once_dom_loaded(), filterAdsFromSectionList(), filterShortsFromSectionList() (+20 more)
-
-### Community 3 - "ClientError"
-Cohesion: 0.12
-Nodes (7): ClientError, disallowedEndpoint, invalidResponse, invalidURL, unsuccessfulStatus, SponsorBlockClient, SponsorBlockClientTests
 
 ### Community 4 - "DownloaderVM.kt"
 Cohesion: 0.06
@@ -118,9 +116,9 @@ Nodes (7): scripts, ai-analyze, analyze, capture, check, save-storage-state, tes
 Cohesion: 0.19
 Nodes (18): AD_RESPONSE_KEYWORDS, buildCaptureTargets(), buildResponseFileName(), captureTarget(), DEFAULT_CAPTURES, isTextualContentType(), main(), matchesAdSignal() (+10 more)
 
-### Community 7 - "ContentView"
-Cohesion: 0.13
-Nodes (8): ContentView, VidroXApp, .body, LoadingOverlay, .body, OfflineOverlay, .body, SwiftUI
+### Community 7 - ".body"
+Cohesion: 0.21
+Nodes (5): .body, LoadingOverlay, .body, OfflineOverlay, .body
 
 ### Community 8 - "assets/userscripts.js"
 Cohesion: 0.12
@@ -131,8 +129,8 @@ Cohesion: 0.05
 Nodes (10): UpdateAppScreen(), UpdateDialog(), YTButton(), SplashLoading(), DirectionPadOverlay(), NavigationButton(), OfflineOverlay(), RemoteUpdateDialog() (+2 more)
 
 ### Community 10 - "Foundation"
-Cohesion: 0.23
-Nodes (6): Combine, CoreGraphics, Foundation, VidroX, WebKit, XCTest
+Cohesion: 0.18
+Nodes (7): Combine, CoreGraphics, Foundation, ContentRuleTests, VidroX, WebKit, XCTest
 
 ### Community 12 - "Implementation Plan: VidroX for iPhone"
 Cohesion: 0.07
@@ -171,16 +169,12 @@ Cohesion: 0.12
 Nodes (16): Android VidroX Remote Tasks, Checkpoint: Complete, Checkpoint: End to End, Checkpoint: Web Integration, Task 1: Add the iOS project and WebView shell, Task 2: Inject scripts and block advertising hosts, Task 3: Implement native JavaScript bridges, Task 4: Add iPhone controls and connection UI (+8 more)
 
 ### Community 25 - "RemoteAction"
-Cohesion: 0.09
-Nodes (16): RemoteAction, BACK, DOWN, LEFT, OPEN, PLAY_PAUSE, RIGHT, SEEK_BACK (+8 more)
+Cohesion: 0.07
+Nodes (18): WebViewRemoteDispatcher, dispatchDpadKey(), RemoteAction, BACK, DOWN, LEFT, OPEN, PLAY_PAUSE (+10 more)
 
 ### Community 36 - "RemoteRelease.kt"
 Cohesion: 0.15
 Nodes (9): compareVersions(), fetchRemoteRelease(), findRemoteApkAsset(), getRemoteUpdate(), localVersion(), remoteAssetName(), RemoteRelease, RemoteUpdateViewModel (+1 more)
-
-### Community 38 - ".pageZoom"
-Cohesion: 0.22
-Nodes (3): TelevisionWebView, TelevisionWebViewTests, UIKit
 
 ### Community 39 - "RemoteControlServer.kt"
 Cohesion: 0.06
@@ -191,8 +185,8 @@ Cohesion: 0.17
 Nodes (11): ADR-002: Use NSD and a local TCP protocol for Android remote control, Alternatives Considered, Cloud relay, Consequences, Context, Date, Decision, Google Cast SDK (+3 more)
 
 ### Community 41 - "View"
-Cohesion: 0.24
-Nodes (5): ButtonStyle, .remoteControl, DirectionPadView, .body, RemoteControlButtonStyle
+Cohesion: 0.18
+Nodes (6): ContentView, ButtonStyle, .remoteControl, DirectionPadView, .body, RemoteControlButtonStyle
 
 ### Community 42 - "RemoteKey"
 Cohesion: 0.18
@@ -201,6 +195,14 @@ Nodes (8): RemoteKey, down, escape, .event, left, right, select, up
 ### Community 43 - "manageUpdate.kt"
 Cohesion: 0.17
 Nodes (9): YoutubeVM, JavaScriptEvaluator, compareVersions(), fetchUpdate(), findApkAsset(), getLocalVersion(), getSkipVersion(), getUpdate() (+1 more)
+
+### Community 46 - "SwiftUI"
+Cohesion: 0.15
+Nodes (5): VidroXApp, .body, ContentViewLayoutTests, SwiftUI, UIKit
+
+### Community 47 - "YoutubeWV"
+Cohesion: 0.28
+Nodes (7): YoutubeWV(), configureCookies(), configureFocusAndTouch(), configureScale(), configureWebSettings(), shouldCheckForUpdate(), tryAddDocumentStartScript()
 
 ### Community 49 - "analyze.mjs"
 Cohesion: 0.23
@@ -218,29 +220,41 @@ Nodes (4): Behavior, Goal, Specification: VidroX Remote for Android, Success cri
 Cohesion: 0.29
 Nodes (6): playwright, dependencies, playwright, name, private, type
 
+### Community 55 - "ClientError"
+Cohesion: 0.25
+Nodes (5): ClientError, disallowedEndpoint, invalidResponse, invalidURL, unsuccessfulStatus
+
 ### Community 57 - "adblock.test.mjs"
 Cohesion: 0.18
 Nodes (5): ad, continuation, nextTile, source, tile
 
+### Community 59 - ".shouldInterceptRequest"
+Cohesion: 0.38
+Nodes (3): emptyResponse(), isAdUrl(), How Ad Blocking Works
+
+### Community 61 - "Specification: Android VidroX Receiver"
+Cohesion: 0.33
+Nodes (5): Behavior, Failure handling, Goal, Specification: Android VidroX Receiver, Success criteria
+
 ## Knowledge Gaps
 - **146 isolated node(s):** `CoreGraphics`, `.body`, `.body`, `invalidURL`, `disallowedEndpoint` (+141 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 302 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `WebViewModel` connect `WebViewModel` to `Coordinator`, `ContentView`, `View`, `Foundation`, `RemoteKey`, `.body`?**
+- **Why does `WebViewModel` connect `WebViewModel` to `Coordinator`, `.body`, `View`, `Foundation`, `RemoteKey`?**
   _High betweenness centrality (0.155) - this node is a cross-community bridge._
 - **Are the 5 inferred relationships involving `WebViewModel` (e.g. with `ContentView` and `.testCancelledNavigationDoesNotShowOfflineState()`) actually correct?**
   _`WebViewModel` has 5 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `CoreGraphics`, `.body`, `.body` to the rest of the system?**
   _146 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `YoutubeWVWebViewSupport.kt` be split into smaller, more focused modules?**
-  _Cohesion score 0.05273937532002048 - nodes in this community are weakly interconnected._
-- **Why does `ExitBridge` connect `Implementation Plan: VidroX for iPhone` to `remote/MainActivity.kt`, `YoutubeWVWebViewSupport.kt`?**
+- **Should `raw/userscripts.js` be split into smaller, more focused modules?**
+  _Cohesion score 0.08080808080808081 - nodes in this community are weakly interconnected._
+- **Why does `ExitBridge` connect `Implementation Plan: VidroX for iPhone` to `remote/MainActivity.kt`, `YoutubeWV`?**
   _High betweenness centrality (0.106) - this node is a cross-community bridge._
 - **Are the 12 inferred relationships involving `YoutubeWV()` (e.g. with `SplashLoading()` and `DirectionPadOverlay()`) actually correct?**
   _`YoutubeWV()` has 12 INFERRED edges - model-reasoned connections that need verification._
-- **Should `raw/userscripts.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.08080808080808081 - nodes in this community are weakly interconnected._
+- **Should `DownloaderVM.kt` be split into smaller, more focused modules?**
+  _Cohesion score 0.058173076923076925 - nodes in this community are weakly interconnected._

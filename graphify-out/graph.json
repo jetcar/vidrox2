@@ -30,43 +30,17 @@
       "source_location": "L5"
     },
     {
-      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher",
-      "label": "WebViewRemoteDispatcher",
+      "id": "ios_vidroxtests_contentruletests_contentruletests",
+      "label": "ContentRuleTests",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
+      "community": 10,
+      "community_name": "Foundation",
       "file_type": "code",
-      "norm_label": "webviewremotedispatcher",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
-      "source_location": "L11"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155",
-      "label": "NetworkCallback",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "networkcallback",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
-      "source_location": "L155"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109",
-      "label": "WebViewClient",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "webviewclient",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L109"
+      "norm_label": "contentruletests",
+      "source_file": "ios/VidroXTests/ContentRuleTests.swift",
+      "source_location": "L5"
     },
     {
       "id": "remote_src_main_java_com_jetcar_vidrox_remote_youtubebrowser_youtubebrowser_object_webviewclient_l130",
@@ -170,7 +144,20 @@
       "file_type": "code",
       "norm_label": "sponsorblockhandler",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1156"
+      "source_location": "L1166"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher",
+      "label": "WebViewRemoteDispatcher",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "file_type": "code",
+      "norm_label": "webviewremotedispatcher",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
+      "source_location": "L11"
     },
     {
       "id": "remote_core_src_main_kotlin_com_jetcar_vidrox_remote_core_remoteprotocol_remoteaction",
@@ -251,26 +238,13 @@
       "source_location": "L7"
     },
     {
-      "id": "ios_vidrox_web_sponsorblockclient_clienterror",
-      "label": "ClientError",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "clienterror",
-      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
-      "source_location": "L4"
-    },
-    {
       "id": "ios_vidrox_web_sponsorblockclient_sponsorblockclient",
       "label": "SponsorBlockClient",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": "sponsorblockclient",
       "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
@@ -283,7 +257,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": "sponsorblockclienttests",
       "source_file": "ios/VidroXTests/SponsorBlockClientTests.swift",
@@ -537,6 +511,19 @@
       "source_location": "L33"
     },
     {
+      "id": "ios_vidrox_app_contentview_contentview",
+      "label": "ContentView",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 41,
+      "community_name": "View",
+      "file_type": "code",
+      "norm_label": "contentview",
+      "source_file": "ios/VidroX/App/ContentView.swift",
+      "source_location": "L3"
+    },
+    {
       "id": "ios_vidrox_ui_directionpadview_buttonstyle",
       "label": "ButtonStyle",
       "_callable": true,
@@ -641,17 +628,17 @@
       "source_location": "L4"
     },
     {
-      "id": "ios_vidroxtests_contentruletests_contentruletests",
-      "label": "ContentRuleTests",
+      "id": "ios_vidrox_app_vidroxapp_vidroxapp",
+      "label": "VidroXApp",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 46,
-      "community_name": "XCTestCase",
+      "community_name": "SwiftUI",
       "file_type": "code",
-      "norm_label": "contentruletests",
-      "source_file": "ios/VidroXTests/ContentRuleTests.swift",
-      "source_location": "L5"
+      "norm_label": "vidroxapp",
+      "source_file": "ios/VidroX/App/VidroXApp.swift",
+      "source_location": "L3"
     },
     {
       "id": "ios_vidroxtests_contentviewlayouttests_contentviewlayouttests",
@@ -660,37 +647,50 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 46,
-      "community_name": "XCTestCase",
+      "community_name": "SwiftUI",
       "file_type": "code",
       "norm_label": "contentviewlayouttests",
       "source_file": "ios/VidroXTests/ContentViewLayoutTests.swift",
       "source_location": "L5"
     },
     {
-      "id": "ios_vidrox_app_contentview_contentview",
-      "label": "ContentView",
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109",
+      "label": "WebViewClient",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 7,
-      "community_name": "ContentView",
+      "community": 48,
+      "community_name": "WebViewClient",
       "file_type": "code",
-      "norm_label": "contentview",
-      "source_file": "ios/VidroX/App/ContentView.swift",
-      "source_location": "L3"
+      "norm_label": "webviewclient",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L109"
     },
     {
-      "id": "ios_vidrox_app_vidroxapp_vidroxapp",
-      "label": "VidroXApp",
+      "id": "ios_vidrox_web_sponsorblockclient_clienterror",
+      "label": "ClientError",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 7,
-      "community_name": "ContentView",
+      "community": 55,
+      "community_name": "ClientError",
       "file_type": "code",
-      "norm_label": "vidroxapp",
-      "source_file": "ios/VidroX/App/VidroXApp.swift",
-      "source_location": "L3"
+      "norm_label": "clienterror",
+      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
+      "source_location": "L4"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155",
+      "label": "NetworkCallback",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 56,
+      "community_name": "NetworkCallback",
+      "file_type": "code",
+      "norm_label": "networkcallback",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
+      "source_location": "L155"
     },
     {
       "id": "ios_vidrox_ui_statusoverlay_loadingoverlay",
@@ -699,7 +699,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 7,
-      "community_name": "ContentView",
+      "community_name": ".body",
       "file_type": "code",
       "norm_label": "loadingoverlay",
       "source_file": "ios/VidroX/UI/StatusOverlay.swift",
@@ -712,7 +712,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 7,
-      "community_name": "ContentView",
+      "community_name": ".body",
       "file_type": "code",
       "norm_label": "offlineoverlay",
       "source_file": "ios/VidroX/UI/StatusOverlay.swift",
@@ -730,30 +730,6 @@
       "norm_label": "sponsorblockhandler",
       "source_file": "assets/userscripts.js",
       "source_location": "L831"
-    },
-    {
-      "id": "ios_vidrox_web_webviewmodel_webviewmodel_attach",
-      "label": ".attach()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "WebViewModel",
-      "file_type": "code",
-      "norm_label": ".attach()",
-      "source_file": "ios/VidroX/Web/WebViewModel.swift",
-      "source_location": "L39"
-    },
-    {
-      "id": "ios_vidrox_web_webviewmodel_webviewmodel_detach",
-      "label": ".detach()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "WebViewModel",
-      "file_type": "code",
-      "norm_label": ".detach()",
-      "source_file": "ios/VidroX/Web/WebViewModel.swift",
-      "source_location": "L43"
     },
     {
       "id": "ios_vidrox_web_webviewmodel_webviewmodel_didcommitnavigation",
@@ -898,222 +874,6 @@
       "source_location": "L7"
     },
     {
-      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher_dispatch",
-      "label": ".dispatch()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".dispatch()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
-      "source_location": "L17"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher_dispatchkey",
-      "label": ".dispatchKey()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".dispatchkey()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
-      "source_location": "L40"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher_open",
-      "label": ".open()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".open()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
-      "source_location": "L34"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher_seekscript",
-      "label": ".seekScript()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".seekscript()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
-      "source_location": "L45"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv",
-      "label": "YoutubeWV()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "youtubewv()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
-      "source_location": "L56"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155_onavailable",
-      "label": ".onAvailable()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".onavailable()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
-      "source_location": "L156"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155_oncapabilitieschanged",
-      "label": ".onCapabilitiesChanged()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".oncapabilitieschanged()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
-      "source_location": "L164"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155_onlost",
-      "label": ".onLost()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".onlost()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
-      "source_location": "L160"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155_onunavailable",
-      "label": ".onUnavailable()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".onunavailable()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
-      "source_location": "L171"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_configurecookies",
-      "label": "configureCookies()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "configurecookies()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L62"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_configurefocusandtouch",
-      "label": "configureFocusAndTouch()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "configurefocusandtouch()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L192"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_configurescale",
-      "label": "configureScale()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "configurescale()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L252"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_configurewebsettings",
-      "label": "configureWebSettings()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "configurewebsettings()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L69"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient",
-      "label": "createLoggingWebViewClient()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "createloggingwebviewclient()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L103"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onpagefinished",
-      "label": ".onPageFinished()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".onpagefinished()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L116"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onpagestarted",
-      "label": ".onPageStarted()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".onpagestarted()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L110"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onreceivederror",
-      "label": ".onReceivedError()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".onreceivederror()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L137"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onreceivedhttperror",
-      "label": ".onReceivedHttpError()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".onreceivedhttperror()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L152"
-    },
-    {
       "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onreceivedsslerror",
       "label": ".onReceivedSslError()",
       "_callable": true,
@@ -1124,42 +884,6 @@
       "norm_label": ".onreceivedsslerror()",
       "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
       "source_location": "L167"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_shouldinterceptrequest",
-      "label": ".shouldInterceptRequest()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": ".shouldinterceptrequest()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L122"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_dispatchdpadkey",
-      "label": "dispatchDpadKey()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "dispatchdpadkey()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L273"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_emptyresponse",
-      "label": "emptyResponse()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "emptyresponse()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L54"
     },
     {
       "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_hasinternetconnection",
@@ -1174,52 +898,26 @@
       "source_location": "L280"
     },
     {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_isadurl",
-      "label": "isAdUrl()",
+      "id": "ios_vidroxtests_contentruletests_contentruletests_testcontentrulesuseblockaction",
+      "label": ".testContentRulesUseBlockAction()",
       "_callable": true,
       "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
+      "community": 10,
+      "community_name": "Foundation",
       "file_type": "code",
-      "norm_label": "isadurl()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L43"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_shouldcheckforupdate",
-      "label": "shouldCheckForUpdate()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "shouldcheckforupdate()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L57"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_tryadddocumentstartscript",
-      "label": "tryAddDocumentStartScript()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "tryadddocumentstartscript()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
-      "source_location": "L85"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_utils_readraw_readraw",
-      "label": "readRaw()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "readraw()",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/utils/readRaw.kt",
-      "source_location": "L5"
+      "metadata": {
+        "unresolved_calls": [
+          {
+            "callee": "jsonObject",
+            "receiver_type": "JSONSerialization",
+            "lang": "swift",
+            "line": "L26"
+          }
+        ]
+      },
+      "norm_label": ".testcontentrulesuseblockaction()",
+      "source_file": "ios/VidroXTests/ContentRuleTests.swift",
+      "source_location": "L23"
     },
     {
       "id": "remote_src_main_java_com_jetcar_vidrox_remote_youtubebrowser_istrustedwebnavigation",
@@ -1663,7 +1361,7 @@
       "file_type": "code",
       "norm_label": "applyshortshidingcss()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1415"
+      "source_location": "L1425"
     },
     {
       "id": "app_src_main_res_raw_userscripts_buttonitem",
@@ -1699,7 +1397,7 @@
       "file_type": "code",
       "norm_label": "clickskipbutton()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L793"
+      "source_location": "L803"
     },
     {
       "id": "app_src_main_res_raw_userscripts_collectdeclaredadranges",
@@ -1735,7 +1433,7 @@
       "file_type": "code",
       "norm_label": "execute_once_dom_loaded()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1375"
+      "source_location": "L1385"
     },
     {
       "id": "app_src_main_res_raw_userscripts_filteradsfromsectionlist",
@@ -1759,7 +1457,7 @@
       "file_type": "code",
       "norm_label": "filtershortsfromsectionlist()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L963"
+      "source_location": "L973"
     },
     {
       "id": "app_src_main_res_raw_userscripts_foreachsectionlist",
@@ -1771,7 +1469,7 @@
       "file_type": "code",
       "norm_label": "foreachsectionlist()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L978"
+      "source_location": "L988"
     },
     {
       "id": "app_src_main_res_raw_userscripts_getsearchbar",
@@ -1795,7 +1493,7 @@
       "file_type": "code",
       "norm_label": "getshelftitletext()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L879"
+      "source_location": "L889"
     },
     {
       "id": "app_src_main_res_raw_userscripts_installshortshidingobserver",
@@ -1807,7 +1505,7 @@
       "file_type": "code",
       "norm_label": "installshortshidingobserver()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1486"
+      "source_location": "L1496"
     },
     {
       "id": "app_src_main_res_raw_userscripts_isaduivisible",
@@ -1819,7 +1517,7 @@
       "file_type": "code",
       "norm_label": "isaduivisible()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L784"
+      "source_location": "L794"
     },
     {
       "id": "app_src_main_res_raw_userscripts_isshortsendpoint",
@@ -1831,7 +1529,7 @@
       "file_type": "code",
       "norm_label": "isshortsendpoint()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L888"
+      "source_location": "L898"
     },
     {
       "id": "app_src_main_res_raw_userscripts_isshortsguideentry",
@@ -1843,7 +1541,7 @@
       "file_type": "code",
       "norm_label": "isshortsguideentry()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1050"
+      "source_location": "L1060"
     },
     {
       "id": "app_src_main_res_raw_userscripts_isshortsitem",
@@ -1855,7 +1553,7 @@
       "file_type": "code",
       "norm_label": "isshortsitem()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L897"
+      "source_location": "L907"
     },
     {
       "id": "app_src_main_res_raw_userscripts_isshortsshelf",
@@ -1867,7 +1565,7 @@
       "file_type": "code",
       "norm_label": "isshortsshelf()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L923"
+      "source_location": "L933"
     },
     {
       "id": "app_src_main_res_raw_userscripts_patchbundledjsonreferences",
@@ -1879,7 +1577,7 @@
       "file_type": "code",
       "norm_label": "patchbundledjsonreferences()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L725"
+      "source_location": "L735"
     },
     {
       "id": "app_src_main_res_raw_userscripts_patchresolvecommand",
@@ -1915,7 +1613,7 @@
       "file_type": "code",
       "norm_label": "removeshortselements()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1452"
+      "source_location": "L1462"
     },
     {
       "id": "app_src_main_res_raw_userscripts_removeshortsfromshelf",
@@ -1927,7 +1625,7 @@
       "file_type": "code",
       "norm_label": "removeshortsfromshelf()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L946"
+      "source_location": "L956"
     },
     {
       "id": "app_src_main_res_raw_userscripts_resolvecommand",
@@ -1951,7 +1649,7 @@
       "file_type": "code",
       "norm_label": ".json()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L696"
+      "source_location": "L706"
     },
     {
       "id": "app_src_main_res_raw_userscripts_rightrotate",
@@ -1963,7 +1661,7 @@
       "file_type": "code",
       "norm_label": "rightrotate()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1061"
+      "source_location": "L1071"
     },
     {
       "id": "app_src_main_res_raw_userscripts_scrubplayerads",
@@ -2011,7 +1709,7 @@
       "file_type": "code",
       "norm_label": "skipdeclaredadrange()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L823"
+      "source_location": "L833"
     },
     {
       "id": "app_src_main_res_raw_userscripts_sponsorblockhandler_attachvideo",
@@ -2023,7 +1721,7 @@
       "file_type": "code",
       "norm_label": ".attachvideo()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1228"
+      "source_location": "L1238"
     },
     {
       "id": "app_src_main_res_raw_userscripts_sponsorblockhandler_buildoverlay",
@@ -2035,7 +1733,7 @@
       "file_type": "code",
       "norm_label": ".buildoverlay()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1242"
+      "source_location": "L1252"
     },
     {
       "id": "app_src_main_res_raw_userscripts_sponsorblockhandler_constructor",
@@ -2047,7 +1745,7 @@
       "file_type": "code",
       "norm_label": ".constructor()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1169"
+      "source_location": "L1179"
     },
     {
       "id": "app_src_main_res_raw_userscripts_sponsorblockhandler_destroy",
@@ -2059,7 +1757,7 @@
       "file_type": "code",
       "norm_label": ".destroy()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1318"
+      "source_location": "L1328"
     },
     {
       "id": "app_src_main_res_raw_userscripts_sponsorblockhandler_getskippablecategories",
@@ -2071,7 +1769,7 @@
       "file_type": "code",
       "norm_label": ".getskippablecategories()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1217"
+      "source_location": "L1227"
     },
     {
       "id": "app_src_main_res_raw_userscripts_sponsorblockhandler_init",
@@ -2083,7 +1781,7 @@
       "file_type": "code",
       "norm_label": ".init()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1173"
+      "source_location": "L1183"
     },
     {
       "id": "app_src_main_res_raw_userscripts_sponsorblockhandler_scheduleskip",
@@ -2095,7 +1793,7 @@
       "file_type": "code",
       "norm_label": ".scheduleskip()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1284"
+      "source_location": "L1294"
     },
     {
       "id": "app_src_main_res_raw_userscripts_stripadsfromresponse",
@@ -2119,7 +1817,7 @@
       "file_type": "code",
       "norm_label": "stripshortsfromresponse()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1012"
+      "source_location": "L1022"
     },
     {
       "id": "app_src_main_res_raw_userscripts_whendomready",
@@ -2168,6 +1866,66 @@
       "norm_label": ".readlimitedline()",
       "source_file": "app/src/main/java/com/jetcar/vidrox/remote/RemoteControlServer.kt",
       "source_location": "L171"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher_dispatch",
+      "label": ".dispatch()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "file_type": "code",
+      "norm_label": ".dispatch()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
+      "source_location": "L17"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher_dispatchkey",
+      "label": ".dispatchKey()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "file_type": "code",
+      "norm_label": ".dispatchkey()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
+      "source_location": "L40"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher_open",
+      "label": ".open()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "file_type": "code",
+      "norm_label": ".open()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
+      "source_location": "L34"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_webviewremotedispatcher_seekscript",
+      "label": ".seekScript()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "file_type": "code",
+      "norm_label": ".seekscript()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
+      "source_location": "L45"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_dispatchdpadkey",
+      "label": "dispatchDpadKey()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "file_type": "code",
+      "norm_label": "dispatchdpadkey()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L273"
     },
     {
       "id": "remote_core_src_main_kotlin_com_jetcar_vidrox_remote_core_remoteprotocol_remoteaction_fromwirename",
@@ -2415,7 +2173,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": ".fetch()",
       "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
@@ -2427,7 +2185,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "metadata": {
         "unresolved_calls": [
@@ -2455,7 +2213,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": ".validatedurl()",
       "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
@@ -2467,7 +2225,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": ".testallowsexpectedsponsorblockendpoint()",
       "source_file": "ios/VidroXTests/SponsorBlockClientTests.swift",
@@ -2479,7 +2237,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "metadata": {
         "unresolved_calls": [
@@ -2501,7 +2259,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": ".testrejectsmalformedresponse()",
       "source_file": "ios/VidroXTests/SponsorBlockClientTests.swift",
@@ -2513,7 +2271,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": ".testrejectsuntrustedendpoints()",
       "source_file": "ios/VidroXTests/SponsorBlockClientTests.swift",
@@ -2525,7 +2283,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": ".testreturnsemptyobjectwhenvideoismissing()",
       "source_file": "ios/VidroXTests/SponsorBlockClientTests.swift",
@@ -2544,16 +2302,28 @@
       "source_location": "L4"
     },
     {
-      "id": "ios_vidrox_web_webviewmodel_webviewmodel_handleexitrequest",
-      "label": ".handleExitRequest()",
+      "id": "ios_vidrox_web_webviewmodel_webviewmodel_attach",
+      "label": ".attach()",
       "_callable": true,
       "_origin": "ast",
       "community": 35,
       "community_name": "Coordinator",
       "file_type": "code",
-      "norm_label": ".handleexitrequest()",
+      "norm_label": ".attach()",
       "source_file": "ios/VidroX/Web/WebViewModel.swift",
-      "source_location": "L111"
+      "source_location": "L39"
+    },
+    {
+      "id": "ios_vidrox_web_webviewmodel_webviewmodel_detach",
+      "label": ".detach()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 35,
+      "community_name": "Coordinator",
+      "file_type": "code",
+      "norm_label": ".detach()",
+      "source_file": "ios/VidroX/Web/WebViewModel.swift",
+      "source_location": "L43"
     },
     {
       "id": "ios_vidrox_web_youtubewebview_coordinator_connect",
@@ -3618,34 +3388,12 @@
       "source_location": "L14"
     },
     {
-      "id": "ios_vidroxtests_contentruletests_contentruletests_testcontentrulesuseblockaction",
-      "label": ".testContentRulesUseBlockAction()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 45,
-      "community_name": ".addUserScript",
-      "file_type": "code",
-      "metadata": {
-        "unresolved_calls": [
-          {
-            "callee": "jsonObject",
-            "receiver_type": "JSONSerialization",
-            "lang": "swift",
-            "line": "L26"
-          }
-        ]
-      },
-      "norm_label": ".testcontentrulesuseblockaction()",
-      "source_file": "ios/VidroXTests/ContentRuleTests.swift",
-      "source_location": "L23"
-    },
-    {
       "id": "ios_vidroxtests_contentruletests_contentruletests_testcontentrulejsoncontainseveryadvertisinghost",
       "label": ".testContentRuleJSONContainsEveryAdvertisingHost()",
       "_callable": true,
       "_origin": "ast",
-      "community": 46,
-      "community_name": "XCTestCase",
+      "community": 45,
+      "community_name": ".addUserScript",
       "file_type": "code",
       "metadata": {
         "unresolved_calls": [
@@ -3673,7 +3421,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 46,
-      "community_name": "XCTestCase",
+      "community_name": "SwiftUI",
       "file_type": "code",
       "norm_label": ".testtelevisioncontentusessixteenbyninelayout()",
       "source_file": "ios/VidroXTests/ContentViewLayoutTests.swift",
@@ -3685,57 +3433,143 @@
       "_callable": true,
       "_origin": "ast",
       "community": 46,
-      "community_name": "XCTestCase",
+      "community_name": "SwiftUI",
       "file_type": "code",
       "norm_label": ".testwebcontenthasextratopclearance()",
       "source_file": "ios/VidroXTests/ContentViewLayoutTests.swift",
       "source_location": "L7"
     },
     {
-      "id": "ios_vidrox_web_webviewmodel_webviewmodel_navigateback",
-      "label": ".navigateBack()",
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv",
+      "label": "YoutubeWV()",
       "_callable": true,
       "_origin": "ast",
       "community": 47,
-      "community_name": ".body",
+      "community_name": "YoutubeWV",
       "file_type": "code",
-      "norm_label": ".navigateback()",
-      "source_file": "ios/VidroX/Web/WebViewModel.swift",
-      "source_location": "L107"
+      "norm_label": "youtubewv()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
+      "source_location": "L56"
     },
     {
-      "id": "ios_vidrox_web_webviewmodel_webviewmodel_sendremotekey",
-      "label": ".sendRemoteKey()",
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_configurecookies",
+      "label": "configureCookies()",
       "_callable": true,
       "_origin": "ast",
       "community": 47,
-      "community_name": ".body",
+      "community_name": "YoutubeWV",
       "file_type": "code",
-      "metadata": {
-        "unresolved_calls": [
-          {
-            "callee": "evaluateJavaScript",
-            "receiver_type": "WKWebView",
-            "lang": "swift",
-            "line": "L89"
-          }
-        ]
-      },
-      "norm_label": ".sendremotekey()",
-      "source_file": "ios/VidroX/Web/WebViewModel.swift",
-      "source_location": "L87"
+      "norm_label": "configurecookies()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L62"
     },
     {
-      "id": "ios_vidrox_web_webviewmodel_webviewmodel_showcontrols",
-      "label": ".showControls()",
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_configurefocusandtouch",
+      "label": "configureFocusAndTouch()",
       "_callable": true,
       "_origin": "ast",
       "community": 47,
-      "community_name": ".body",
+      "community_name": "YoutubeWV",
       "file_type": "code",
-      "norm_label": ".showcontrols()",
-      "source_file": "ios/VidroX/Web/WebViewModel.swift",
-      "source_location": "L83"
+      "norm_label": "configurefocusandtouch()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L192"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_configurescale",
+      "label": "configureScale()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 47,
+      "community_name": "YoutubeWV",
+      "file_type": "code",
+      "norm_label": "configurescale()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L252"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_configurewebsettings",
+      "label": "configureWebSettings()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 47,
+      "community_name": "YoutubeWV",
+      "file_type": "code",
+      "norm_label": "configurewebsettings()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L69"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_shouldcheckforupdate",
+      "label": "shouldCheckForUpdate()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 47,
+      "community_name": "YoutubeWV",
+      "file_type": "code",
+      "norm_label": "shouldcheckforupdate()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L57"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_tryadddocumentstartscript",
+      "label": "tryAddDocumentStartScript()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 47,
+      "community_name": "YoutubeWV",
+      "file_type": "code",
+      "norm_label": "tryadddocumentstartscript()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L85"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient",
+      "label": "createLoggingWebViewClient()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 48,
+      "community_name": "WebViewClient",
+      "file_type": "code",
+      "norm_label": "createloggingwebviewclient()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L103"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onpagefinished",
+      "label": ".onPageFinished()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 48,
+      "community_name": "WebViewClient",
+      "file_type": "code",
+      "norm_label": ".onpagefinished()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L116"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onpagestarted",
+      "label": ".onPageStarted()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 48,
+      "community_name": "WebViewClient",
+      "file_type": "code",
+      "norm_label": ".onpagestarted()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L110"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onreceivederror",
+      "label": ".onReceivedError()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 48,
+      "community_name": "WebViewClient",
+      "file_type": "code",
+      "norm_label": ".onreceivederror()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L137"
     },
     {
       "id": "tools_youtube_tv_capture_analyze_analyzefixtures",
@@ -3846,6 +3680,54 @@
       "source_location": "L94"
     },
     {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155_onavailable",
+      "label": ".onAvailable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 56,
+      "community_name": "NetworkCallback",
+      "file_type": "code",
+      "norm_label": ".onavailable()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
+      "source_location": "L156"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155_oncapabilitieschanged",
+      "label": ".onCapabilitiesChanged()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 56,
+      "community_name": "NetworkCallback",
+      "file_type": "code",
+      "norm_label": ".oncapabilitieschanged()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
+      "source_location": "L164"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155_onlost",
+      "label": ".onLost()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 56,
+      "community_name": "NetworkCallback",
+      "file_type": "code",
+      "norm_label": ".onlost()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
+      "source_location": "L160"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_youtubewv_object_networkcallback_l155_onunavailable",
+      "label": ".onUnavailable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 56,
+      "community_name": "NetworkCallback",
+      "file_type": "code",
+      "norm_label": ".onunavailable()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWV.kt",
+      "source_location": "L171"
+    },
+    {
       "id": "tools_youtube_tv_capture_adblock_test_client",
       "label": "client()",
       "_callable": true,
@@ -3867,7 +3749,55 @@
       "file_type": "code",
       "norm_label": "overlay()",
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L41"
+      "source_location": "L53"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_onreceivedhttperror",
+      "label": ".onReceivedHttpError()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 59,
+      "community_name": ".shouldInterceptRequest",
+      "file_type": "code",
+      "norm_label": ".onreceivedhttperror()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L152"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_createloggingwebviewclient_object_webviewclient_l109_shouldinterceptrequest",
+      "label": ".shouldInterceptRequest()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 59,
+      "community_name": ".shouldInterceptRequest",
+      "file_type": "code",
+      "norm_label": ".shouldinterceptrequest()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L122"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_emptyresponse",
+      "label": "emptyResponse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 59,
+      "community_name": ".shouldInterceptRequest",
+      "file_type": "code",
+      "norm_label": "emptyresponse()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L54"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_isadurl",
+      "label": "isAdUrl()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 59,
+      "community_name": ".shouldInterceptRequest",
+      "file_type": "code",
+      "norm_label": "isadurl()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/ui/screens/YoutubeWVWebViewSupport.kt",
+      "source_location": "L43"
     },
     {
       "id": "tools_youtube_tv_capture_capture_buildcapturetargets",
@@ -4000,6 +3930,76 @@
       "norm_label": "main()",
       "source_file": "tools/youtube-tv-capture/save-storage-state.mjs",
       "source_location": "L11"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_utils_readraw_readraw",
+      "label": "readRaw()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 62,
+      "community_name": "readRaw",
+      "file_type": "code",
+      "norm_label": "readraw()",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/utils/readRaw.kt",
+      "source_location": "L5"
+    },
+    {
+      "id": "ios_vidrox_web_webviewmodel_webviewmodel_handleexitrequest",
+      "label": ".handleExitRequest()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": ".body",
+      "file_type": "code",
+      "norm_label": ".handleexitrequest()",
+      "source_file": "ios/VidroX/Web/WebViewModel.swift",
+      "source_location": "L111"
+    },
+    {
+      "id": "ios_vidrox_web_webviewmodel_webviewmodel_navigateback",
+      "label": ".navigateBack()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": ".body",
+      "file_type": "code",
+      "norm_label": ".navigateback()",
+      "source_file": "ios/VidroX/Web/WebViewModel.swift",
+      "source_location": "L107"
+    },
+    {
+      "id": "ios_vidrox_web_webviewmodel_webviewmodel_sendremotekey",
+      "label": ".sendRemoteKey()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": ".body",
+      "file_type": "code",
+      "metadata": {
+        "unresolved_calls": [
+          {
+            "callee": "evaluateJavaScript",
+            "receiver_type": "WKWebView",
+            "lang": "swift",
+            "line": "L89"
+          }
+        ]
+      },
+      "norm_label": ".sendremotekey()",
+      "source_file": "ios/VidroX/Web/WebViewModel.swift",
+      "source_location": "L87"
+    },
+    {
+      "id": "ios_vidrox_web_webviewmodel_webviewmodel_showcontrols",
+      "label": ".showControls()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": ".body",
+      "file_type": "code",
+      "norm_label": ".showcontrols()",
+      "source_file": "ios/VidroX/Web/WebViewModel.swift",
+      "source_location": "L83"
     },
     {
       "id": "assets_userscripts_addmenubutton",
@@ -4445,17 +4445,6 @@
       "source_location": ""
     },
     {
-      "id": "ios_vidrox_web_webviewmodel_swift_wkwebview",
-      "label": "WKWebView",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "WebViewModel",
-      "file_type": "code",
-      "norm_label": "wkwebview",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "ios_vidrox_web_webviewmodel_webviewmodel_versionlabel",
       "label": ".versionLabel",
       "_origin": "ast",
@@ -4500,39 +4489,6 @@
       "source_location": ""
     },
     {
-      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher",
-      "label": "WebViewRemoteDispatcher.kt",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "webviewremotedispatcher.kt",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_kt_webview",
-      "label": "WebView",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "webview",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_kt_composable",
-      "label": "Composable",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "composable",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport",
       "label": "YoutubeWVWebViewSupport.kt",
       "_origin": "ast",
@@ -4544,17 +4500,6 @@
       "source_location": "L1"
     },
     {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_android",
-      "label": "android",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "android",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_context",
       "label": "Context",
       "_origin": "ast",
@@ -4562,83 +4507,6 @@
       "community_name": "YoutubeWVWebViewSupport.kt",
       "file_type": "code",
       "norm_label": "context",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_webresourcerequest",
-      "label": "WebResourceRequest",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "webresourcerequest",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_webview",
-      "label": "WebView",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "webview",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_webviewclient",
-      "label": "WebViewClient",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "webviewclient",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_utils_readraw",
-      "label": "readRaw.kt",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "readraw.kt",
-      "source_file": "app/src/main/java/com/jetcar/vidrox/utils/readRaw.kt",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_src_main_java_com_jetcar_vidrox_utils_readraw_kt_context",
-      "label": "Context",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "context",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "network",
-      "label": "Network",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "network",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "networkcapabilities",
-      "label": "NetworkCapabilities",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "networkcapabilities",
       "source_file": "",
       "source_location": ""
     },
@@ -4663,112 +4531,6 @@
       "norm_label": "sslerrorhandler",
       "source_file": "",
       "source_location": ""
-    },
-    {
-      "id": "webresourceerror",
-      "label": "WebResourceError",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "webresourceerror",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "webresourceresponse",
-      "label": "WebResourceResponse",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "code",
-      "norm_label": "webresourceresponse",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "readme_how_ad_blocking_works",
-      "label": "How Ad Blocking Works",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "how ad blocking works",
-      "source_file": "README.md",
-      "source_location": "L105"
-    },
-    {
-      "id": "spec_android_receiver",
-      "label": "SPEC-android-receiver.md",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "spec-android-receiver.md",
-      "source_file": "SPEC-android-receiver.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "spec_android_receiver_behavior",
-      "label": "Behavior",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "behavior",
-      "source_file": "SPEC-android-receiver.md",
-      "source_location": "L7"
-    },
-    {
-      "id": "spec_android_receiver_failure_handling",
-      "label": "Failure handling",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "failure handling",
-      "source_file": "SPEC-android-receiver.md",
-      "source_location": "L18"
-    },
-    {
-      "id": "spec_android_receiver_goal",
-      "label": "Goal",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "goal",
-      "source_file": "SPEC-android-receiver.md",
-      "source_location": "L3"
-    },
-    {
-      "id": "spec_android_receiver_specification_android_vidrox_receiver",
-      "label": "Specification: Android VidroX Receiver",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "specification: android vidrox receiver",
-      "source_file": "SPEC-android-receiver.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "spec_android_receiver_success_criteria",
-      "label": "Success criteria",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "success criteria",
-      "source_file": "SPEC-android-receiver.md",
-      "source_location": "L25"
     },
     {
       "id": "combine",
@@ -4818,6 +4580,17 @@
       "source_location": "L1"
     },
     {
+      "id": "ios_vidrox_web_sponsorblockclient",
+      "label": "SponsorBlockClient.swift",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "Foundation",
+      "file_type": "code",
+      "norm_label": "sponsorblockclient.swift",
+      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
+      "source_location": "L1"
+    },
+    {
       "id": "ios_vidrox_web_webcontentconfiguration",
       "label": "WebContentConfiguration.swift",
       "_origin": "ast",
@@ -4848,17 +4621,6 @@
       "file_type": "code",
       "norm_label": "contentruletests.swift",
       "source_file": "ios/VidroXTests/ContentRuleTests.swift",
-      "source_location": "L1"
-    },
-    {
-      "id": "ios_vidroxtests_contentviewlayouttests",
-      "label": "ContentViewLayoutTests.swift",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Foundation",
-      "file_type": "code",
-      "norm_label": "contentviewlayouttests.swift",
-      "source_file": "ios/VidroXTests/ContentViewLayoutTests.swift",
       "source_location": "L1"
     },
     {
@@ -5802,7 +5564,7 @@
       "file_type": "code",
       "norm_label": ".durationchangehandler()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1211"
+      "source_location": "L1221"
     },
     {
       "id": "app_src_main_res_raw_userscripts_sponsorblockhandler_scheduleskiphandler",
@@ -5813,7 +5575,7 @@
       "file_type": "code",
       "norm_label": ".scheduleskiphandler()",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1210"
+      "source_location": "L1220"
     },
     {
       "id": "readme",
@@ -6459,6 +6221,28 @@
       "source_location": "L1"
     },
     {
+      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher",
+      "label": "WebViewRemoteDispatcher.kt",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "file_type": "code",
+      "norm_label": "webviewremotedispatcher.kt",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/remote/WebViewRemoteDispatcher.kt",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_remote_webviewremotedispatcher_kt_webview",
+      "label": "WebView",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "file_type": "code",
+      "norm_label": "webview",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "illegalargumentexception",
       "label": "IllegalArgumentException",
       "_origin": "ast",
@@ -6710,97 +6494,9 @@
       "label": "Data",
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": "data",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "equatable",
-      "label": "Equatable",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "equatable",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "error",
-      "label": "Error",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "error",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "ios_vidrox_web_sponsorblockclient",
-      "label": "SponsorBlockClient.swift",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "sponsorblockclient.swift",
-      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
-      "source_location": "L1"
-    },
-    {
-      "id": "ios_vidrox_web_sponsorblockclient_clienterror_disallowedendpoint",
-      "label": "disallowedEndpoint",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "disallowedendpoint",
-      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
-      "source_location": "L6"
-    },
-    {
-      "id": "ios_vidrox_web_sponsorblockclient_clienterror_invalidresponse",
-      "label": "invalidResponse",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "invalidresponse",
-      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
-      "source_location": "L7"
-    },
-    {
-      "id": "ios_vidrox_web_sponsorblockclient_clienterror_invalidurl",
-      "label": "invalidURL",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "invalidurl",
-      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
-      "source_location": "L5"
-    },
-    {
-      "id": "ios_vidrox_web_sponsorblockclient_clienterror_unsuccessfulstatus",
-      "label": "unsuccessfulStatus",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "unsuccessfulstatus",
-      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
-      "source_location": "L8"
-    },
-    {
-      "id": "ios_vidrox_web_sponsorblockclient_swift_int",
-      "label": "Int",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "ClientError",
-      "file_type": "code",
-      "norm_label": "int",
       "source_file": "",
       "source_location": ""
     },
@@ -6809,7 +6505,7 @@
       "label": "String",
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": "string",
       "source_file": "",
@@ -6820,7 +6516,7 @@
       "label": "Sendable",
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": "sendable",
       "source_file": "",
@@ -6831,7 +6527,7 @@
       "label": "URL",
       "_origin": "ast",
       "community": 3,
-      "community_name": "ClientError",
+      "community_name": "SponsorBlockClient",
       "file_type": "code",
       "norm_label": "url",
       "source_file": "",
@@ -6910,6 +6606,17 @@
       "norm_label": "settings.gradle.kts",
       "source_file": "settings.gradle.kts",
       "source_location": "L1"
+    },
+    {
+      "id": "ios_vidrox_web_webviewmodel_swift_wkwebview",
+      "label": "WKWebView",
+      "_origin": "ast",
+      "community": 35,
+      "community_name": "Coordinator",
+      "file_type": "code",
+      "norm_label": "wkwebview",
+      "source_file": "",
+      "source_location": ""
     },
     {
       "id": "ios_vidrox_web_youtubewebview_swift_context",
@@ -7143,17 +6850,6 @@
       "source_location": ""
     },
     {
-      "id": "ios_vidrox_web_youtubewebview",
-      "label": "YouTubeWebView.swift",
-      "_origin": "ast",
-      "community": 38,
-      "community_name": ".pageZoom",
-      "file_type": "code",
-      "norm_label": "youtubewebview.swift",
-      "source_file": "ios/VidroX/Web/YouTubeWebView.swift",
-      "source_location": "L1"
-    },
-    {
       "id": "ios_vidrox_web_youtubewebview_swift_cgfloat",
       "label": "CGFloat",
       "_origin": "ast",
@@ -7163,18 +6859,6 @@
       "norm_label": "cgfloat",
       "source_file": "",
       "source_location": ""
-    },
-    {
-      "id": "uikit",
-      "label": "UIKit",
-      "_origin": "ast",
-      "community": 38,
-      "community_name": ".pageZoom",
-      "file_type": "code",
-      "norm_label": "uikit",
-      "source_file": "ios/VidroX/Web/YouTubeWebView.swift",
-      "source_location": "L2",
-      "type": "module"
     },
     {
       "id": "app_src_main_java_com_jetcar_vidrox_remote_remotecontrolserver",
@@ -7684,6 +7368,28 @@
       "source_location": ""
     },
     {
+      "id": "ios_vidrox_app_contentview",
+      "label": "ContentView.swift",
+      "_origin": "ast",
+      "community": 41,
+      "community_name": "View",
+      "file_type": "code",
+      "norm_label": "contentview.swift",
+      "source_file": "ios/VidroX/App/ContentView.swift",
+      "source_location": "L1"
+    },
+    {
+      "id": "ios_vidrox_app_contentview_swift_cgfloat",
+      "label": "CGFloat",
+      "_origin": "ast",
+      "community": 41,
+      "community_name": "View",
+      "file_type": "code",
+      "norm_label": "cgfloat",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "ios_vidrox_ui_directionpadview",
       "label": "DirectionPadView.swift",
       "_origin": "ast",
@@ -7981,26 +7687,160 @@
       "source_location": ""
     },
     {
+      "id": "app",
+      "label": "App",
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "SwiftUI",
+      "file_type": "code",
+      "norm_label": "app",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "ios_vidrox_app_vidroxapp",
+      "label": "VidroXApp.swift",
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "SwiftUI",
+      "file_type": "code",
+      "norm_label": "vidroxapp.swift",
+      "source_file": "ios/VidroX/App/VidroXApp.swift",
+      "source_location": "L1"
+    },
+    {
+      "id": "ios_vidrox_app_vidroxapp_vidroxapp_body",
+      "label": ".body",
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "SwiftUI",
+      "file_type": "code",
+      "norm_label": ".body",
+      "source_file": "ios/VidroX/App/VidroXApp.swift",
+      "source_location": "L5"
+    },
+    {
+      "id": "ios_vidrox_web_youtubewebview",
+      "label": "YouTubeWebView.swift",
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "SwiftUI",
+      "file_type": "code",
+      "norm_label": "youtubewebview.swift",
+      "source_file": "ios/VidroX/Web/YouTubeWebView.swift",
+      "source_location": "L1"
+    },
+    {
+      "id": "ios_vidroxtests_contentviewlayouttests",
+      "label": "ContentViewLayoutTests.swift",
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "SwiftUI",
+      "file_type": "code",
+      "norm_label": "contentviewlayouttests.swift",
+      "source_file": "ios/VidroXTests/ContentViewLayoutTests.swift",
+      "source_location": "L1"
+    },
+    {
+      "id": "scene",
+      "label": "Scene",
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "SwiftUI",
+      "file_type": "code",
+      "norm_label": "scene",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "swiftui",
+      "label": "SwiftUI",
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "SwiftUI",
+      "file_type": "code",
+      "norm_label": "swiftui",
+      "source_file": "ios/VidroX/Web/YouTubeWebView.swift",
+      "source_location": "L1",
+      "type": "module"
+    },
+    {
+      "id": "uikit",
+      "label": "UIKit",
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "SwiftUI",
+      "file_type": "code",
+      "norm_label": "uikit",
+      "source_file": "ios/VidroX/Web/YouTubeWebView.swift",
+      "source_location": "L2",
+      "type": "module"
+    },
+    {
       "id": "xctestcase",
       "label": "XCTestCase",
       "_origin": "ast",
       "community": 46,
-      "community_name": "XCTestCase",
+      "community_name": "SwiftUI",
       "file_type": "code",
       "norm_label": "xctestcase",
       "source_file": "",
       "source_location": ""
     },
     {
-      "id": "ios_vidrox_app_contentview_contentview_body",
-      "label": ".body",
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewv_kt_composable",
+      "label": "Composable",
       "_origin": "ast",
       "community": 47,
-      "community_name": ".body",
+      "community_name": "YoutubeWV",
       "file_type": "code",
-      "norm_label": ".body",
-      "source_file": "ios/VidroX/App/ContentView.swift",
-      "source_location": "L14"
+      "norm_label": "composable",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_webview",
+      "label": "WebView",
+      "_origin": "ast",
+      "community": 47,
+      "community_name": "YoutubeWV",
+      "file_type": "code",
+      "norm_label": "webview",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_android",
+      "label": "android",
+      "_origin": "ast",
+      "community": 48,
+      "community_name": "WebViewClient",
+      "file_type": "code",
+      "norm_label": "android",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_webviewclient",
+      "label": "WebViewClient",
+      "_origin": "ast",
+      "community": 48,
+      "community_name": "WebViewClient",
+      "file_type": "code",
+      "norm_label": "webviewclient",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "webresourceerror",
+      "label": "WebResourceError",
+      "_origin": "ast",
+      "community": 48,
+      "community_name": "WebViewClient",
+      "file_type": "code",
+      "norm_label": "webresourceerror",
+      "source_file": "",
+      "source_location": ""
     },
     {
       "id": "tools_youtube_tv_capture_analyze",
@@ -8390,6 +8230,105 @@
       "source_location": "L1"
     },
     {
+      "id": "equatable",
+      "label": "Equatable",
+      "_origin": "ast",
+      "community": 55,
+      "community_name": "ClientError",
+      "file_type": "code",
+      "norm_label": "equatable",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "error",
+      "label": "Error",
+      "_origin": "ast",
+      "community": 55,
+      "community_name": "ClientError",
+      "file_type": "code",
+      "norm_label": "error",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "ios_vidrox_web_sponsorblockclient_clienterror_disallowedendpoint",
+      "label": "disallowedEndpoint",
+      "_origin": "ast",
+      "community": 55,
+      "community_name": "ClientError",
+      "file_type": "code",
+      "norm_label": "disallowedendpoint",
+      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
+      "source_location": "L6"
+    },
+    {
+      "id": "ios_vidrox_web_sponsorblockclient_clienterror_invalidresponse",
+      "label": "invalidResponse",
+      "_origin": "ast",
+      "community": 55,
+      "community_name": "ClientError",
+      "file_type": "code",
+      "norm_label": "invalidresponse",
+      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
+      "source_location": "L7"
+    },
+    {
+      "id": "ios_vidrox_web_sponsorblockclient_clienterror_invalidurl",
+      "label": "invalidURL",
+      "_origin": "ast",
+      "community": 55,
+      "community_name": "ClientError",
+      "file_type": "code",
+      "norm_label": "invalidurl",
+      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
+      "source_location": "L5"
+    },
+    {
+      "id": "ios_vidrox_web_sponsorblockclient_clienterror_unsuccessfulstatus",
+      "label": "unsuccessfulStatus",
+      "_origin": "ast",
+      "community": 55,
+      "community_name": "ClientError",
+      "file_type": "code",
+      "norm_label": "unsuccessfulstatus",
+      "source_file": "ios/VidroX/Web/SponsorBlockClient.swift",
+      "source_location": "L8"
+    },
+    {
+      "id": "ios_vidrox_web_sponsorblockclient_swift_int",
+      "label": "Int",
+      "_origin": "ast",
+      "community": 55,
+      "community_name": "ClientError",
+      "file_type": "code",
+      "norm_label": "int",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "network",
+      "label": "Network",
+      "_origin": "ast",
+      "community": 56,
+      "community_name": "NetworkCallback",
+      "file_type": "code",
+      "norm_label": "network",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "networkcapabilities",
+      "label": "NetworkCapabilities",
+      "_origin": "ast",
+      "community": 56,
+      "community_name": "NetworkCallback",
+      "file_type": "code",
+      "norm_label": "networkcapabilities",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "tools_youtube_tv_capture_adblock_test",
       "label": "adblock.test.mjs",
       "_origin": "ast",
@@ -8409,7 +8348,7 @@
       "file_type": "code",
       "norm_label": "ad",
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L39"
+      "source_location": "L51"
     },
     {
       "id": "tools_youtube_tv_capture_adblock_test_continuation",
@@ -8420,7 +8359,7 @@
       "file_type": "code",
       "norm_label": "continuation",
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L40"
+      "source_location": "L52"
     },
     {
       "id": "tools_youtube_tv_capture_adblock_test_nexttile",
@@ -8431,7 +8370,7 @@
       "file_type": "code",
       "norm_label": "nexttile",
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L38"
+      "source_location": "L50"
     },
     {
       "id": "tools_youtube_tv_capture_adblock_test_source",
@@ -8453,7 +8392,41 @@
       "file_type": "code",
       "norm_label": "tile",
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L37"
+      "source_location": "L49"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_ui_screens_youtubewvwebviewsupport_kt_webresourcerequest",
+      "label": "WebResourceRequest",
+      "_origin": "ast",
+      "community": 59,
+      "community_name": ".shouldInterceptRequest",
+      "file_type": "code",
+      "norm_label": "webresourcerequest",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "webresourceresponse",
+      "label": "WebResourceResponse",
+      "_origin": "ast",
+      "community": 59,
+      "community_name": ".shouldInterceptRequest",
+      "file_type": "code",
+      "norm_label": "webresourceresponse",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "readme_how_ad_blocking_works",
+      "label": "How Ad Blocking Works",
+      "_origin": "ast",
+      "community": 59,
+      "community_name": ".shouldInterceptRequest",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "how ad blocking works",
+      "source_file": "README.md",
+      "source_location": "L105"
     },
     {
       "id": "tools_youtube_tv_capture_capture",
@@ -8577,13 +8550,96 @@
       "source_location": "L7"
     },
     {
-      "id": "app",
-      "label": "App",
+      "id": "spec_android_receiver",
+      "label": "SPEC-android-receiver.md",
       "_origin": "ast",
-      "community": 7,
-      "community_name": "ContentView",
+      "community": 61,
+      "community_name": "Specification: Android VidroX Receiver",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "spec-android-receiver.md",
+      "source_file": "SPEC-android-receiver.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "spec_android_receiver_behavior",
+      "label": "Behavior",
+      "_origin": "ast",
+      "community": 61,
+      "community_name": "Specification: Android VidroX Receiver",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "behavior",
+      "source_file": "SPEC-android-receiver.md",
+      "source_location": "L7"
+    },
+    {
+      "id": "spec_android_receiver_failure_handling",
+      "label": "Failure handling",
+      "_origin": "ast",
+      "community": 61,
+      "community_name": "Specification: Android VidroX Receiver",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "failure handling",
+      "source_file": "SPEC-android-receiver.md",
+      "source_location": "L18"
+    },
+    {
+      "id": "spec_android_receiver_goal",
+      "label": "Goal",
+      "_origin": "ast",
+      "community": 61,
+      "community_name": "Specification: Android VidroX Receiver",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "goal",
+      "source_file": "SPEC-android-receiver.md",
+      "source_location": "L3"
+    },
+    {
+      "id": "spec_android_receiver_specification_android_vidrox_receiver",
+      "label": "Specification: Android VidroX Receiver",
+      "_origin": "ast",
+      "community": 61,
+      "community_name": "Specification: Android VidroX Receiver",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "specification: android vidrox receiver",
+      "source_file": "SPEC-android-receiver.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "spec_android_receiver_success_criteria",
+      "label": "Success criteria",
+      "_origin": "ast",
+      "community": 61,
+      "community_name": "Specification: Android VidroX Receiver",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "success criteria",
+      "source_file": "SPEC-android-receiver.md",
+      "source_location": "L25"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_utils_readraw",
+      "label": "readRaw.kt",
+      "_origin": "ast",
+      "community": 62,
+      "community_name": "readRaw",
       "file_type": "code",
-      "norm_label": "app",
+      "norm_label": "readraw.kt",
+      "source_file": "app/src/main/java/com/jetcar/vidrox/utils/readRaw.kt",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_src_main_java_com_jetcar_vidrox_utils_readraw_kt_context",
+      "label": "Context",
+      "_origin": "ast",
+      "community": 62,
+      "community_name": "readRaw",
+      "file_type": "code",
+      "norm_label": "context",
       "source_file": "",
       "source_location": ""
     },
@@ -8592,62 +8648,29 @@
       "label": "Double",
       "_origin": "ast",
       "community": 7,
-      "community_name": "ContentView",
+      "community_name": ".body",
       "file_type": "code",
       "norm_label": "double",
       "source_file": "",
       "source_location": ""
     },
     {
-      "id": "ios_vidrox_app_contentview",
-      "label": "ContentView.swift",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "ContentView",
-      "file_type": "code",
-      "norm_label": "contentview.swift",
-      "source_file": "ios/VidroX/App/ContentView.swift",
-      "source_location": "L1"
-    },
-    {
-      "id": "ios_vidrox_app_contentview_swift_cgfloat",
-      "label": "CGFloat",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "ContentView",
-      "file_type": "code",
-      "norm_label": "cgfloat",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "ios_vidrox_app_vidroxapp",
-      "label": "VidroXApp.swift",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "ContentView",
-      "file_type": "code",
-      "norm_label": "vidroxapp.swift",
-      "source_file": "ios/VidroX/App/VidroXApp.swift",
-      "source_location": "L1"
-    },
-    {
-      "id": "ios_vidrox_app_vidroxapp_vidroxapp_body",
+      "id": "ios_vidrox_app_contentview_contentview_body",
       "label": ".body",
       "_origin": "ast",
       "community": 7,
-      "community_name": "ContentView",
+      "community_name": ".body",
       "file_type": "code",
       "norm_label": ".body",
-      "source_file": "ios/VidroX/App/VidroXApp.swift",
-      "source_location": "L5"
+      "source_file": "ios/VidroX/App/ContentView.swift",
+      "source_location": "L14"
     },
     {
       "id": "ios_vidrox_ui_statusoverlay",
       "label": "StatusOverlay.swift",
       "_origin": "ast",
       "community": 7,
-      "community_name": "ContentView",
+      "community_name": ".body",
       "file_type": "code",
       "norm_label": "statusoverlay.swift",
       "source_file": "ios/VidroX/UI/StatusOverlay.swift",
@@ -8658,7 +8681,7 @@
       "label": ".body",
       "_origin": "ast",
       "community": 7,
-      "community_name": "ContentView",
+      "community_name": ".body",
       "file_type": "code",
       "norm_label": ".body",
       "source_file": "ios/VidroX/UI/StatusOverlay.swift",
@@ -8669,7 +8692,7 @@
       "label": ".body",
       "_origin": "ast",
       "community": 7,
-      "community_name": "ContentView",
+      "community_name": ".body",
       "file_type": "code",
       "norm_label": ".body",
       "source_file": "ios/VidroX/UI/StatusOverlay.swift",
@@ -8680,34 +8703,11 @@
       "label": "Void",
       "_origin": "ast",
       "community": 7,
-      "community_name": "ContentView",
+      "community_name": ".body",
       "file_type": "code",
       "norm_label": "void",
       "source_file": "",
       "source_location": ""
-    },
-    {
-      "id": "scene",
-      "label": "Scene",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "ContentView",
-      "file_type": "code",
-      "norm_label": "scene",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "swiftui",
-      "label": "SwiftUI",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "ContentView",
-      "file_type": "code",
-      "norm_label": "swiftui",
-      "source_file": "ios/VidroX/Web/YouTubeWebView.swift",
-      "source_location": "L1",
-      "type": "module"
     },
     {
       "id": "assets_userscripts",
@@ -9000,18 +9000,6 @@
       "type": "external"
     },
     {
-      "id": "keyevent",
-      "label": "keyevent",
-      "_origin": "semantic",
-      "community": 1,
-      "community_name": "YoutubeWVWebViewSupport.kt",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "keyevent",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "motionevent",
       "label": "motionevent",
       "_origin": "semantic",
@@ -9284,6 +9272,18 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "assertthrows",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "keyevent",
+      "label": "keyevent",
+      "_origin": "semantic",
+      "community": 25,
+      "community_name": "RemoteAction",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "keyevent",
       "source_file": "",
       "type": "external"
     },
@@ -11974,7 +11974,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1341",
+      "source_location": "L1351",
       "weight": 1.0
     },
     {
@@ -11986,7 +11986,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1356",
+      "source_location": "L1366",
       "weight": 1.0
     },
     {
@@ -12022,7 +12022,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1446",
+      "source_location": "L1456",
       "weight": 1.0
     },
     {
@@ -12070,7 +12070,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1410",
+      "source_location": "L1420",
       "weight": 1.0
     },
     {
@@ -12082,7 +12082,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1411",
+      "source_location": "L1421",
       "weight": 1.0
     },
     {
@@ -12094,7 +12094,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L966",
+      "source_location": "L976",
       "weight": 1.0
     },
     {
@@ -12106,7 +12106,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L967",
+      "source_location": "L977",
       "weight": 1.0
     },
     {
@@ -12118,7 +12118,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1492",
+      "source_location": "L1502",
       "weight": 1.0
     },
     {
@@ -12130,7 +12130,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1054",
+      "source_location": "L1064",
       "weight": 1.0
     },
     {
@@ -12142,7 +12142,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L918",
+      "source_location": "L928",
       "weight": 1.0
     },
     {
@@ -12154,7 +12154,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L924",
+      "source_location": "L934",
       "weight": 1.0
     },
     {
@@ -12171,6 +12171,18 @@
     },
     {
       "source": "app_src_main_res_raw_userscripts_processapiresponse",
+      "target": "app_src_main_res_raw_userscripts_processapiresponse",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app/src/main/res/raw/userscripts.js",
+      "source_location": "L644",
+      "weight": 1.0
+    },
+    {
+      "source": "app_src_main_res_raw_userscripts_processapiresponse",
       "target": "app_src_main_res_raw_userscripts_captureadrangesfromplayerresponse",
       "relation": "calls",
       "_origin": "ast",
@@ -12178,7 +12190,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L641",
+      "source_location": "L651",
       "weight": 1.0
     },
     {
@@ -12190,7 +12202,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L642",
+      "source_location": "L652",
       "weight": 1.0
     },
     {
@@ -12202,7 +12214,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L647",
+      "source_location": "L657",
       "weight": 1.0
     },
     {
@@ -12214,7 +12226,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L953",
+      "source_location": "L963",
       "weight": 1.0
     },
     {
@@ -12262,7 +12274,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L844",
+      "source_location": "L854",
       "weight": 1.0
     },
     {
@@ -12274,7 +12286,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1234",
+      "source_location": "L1244",
       "weight": 1.0
     },
     {
@@ -12286,7 +12298,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1211",
+      "source_location": "L1221",
       "weight": 1.0
     },
     {
@@ -12298,7 +12310,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1183",
+      "source_location": "L1193",
       "weight": 1.0
     },
     {
@@ -12310,7 +12322,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1208",
+      "source_location": "L1218",
       "weight": 1.0
     },
     {
@@ -12322,7 +12334,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1213",
+      "source_location": "L1223",
       "weight": 1.0
     },
     {
@@ -12334,7 +12346,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1214",
+      "source_location": "L1224",
       "weight": 1.0
     },
     {
@@ -12346,7 +12358,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1311",
+      "source_location": "L1321",
       "weight": 1.0
     },
     {
@@ -12358,7 +12370,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1313",
+      "source_location": "L1323",
       "weight": 1.0
     },
     {
@@ -12370,7 +12382,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1210",
+      "source_location": "L1220",
       "weight": 1.0
     },
     {
@@ -12406,7 +12418,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1013",
+      "source_location": "L1023",
       "weight": 1.0
     },
     {
@@ -12418,7 +12430,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1019",
+      "source_location": "L1029",
       "weight": 1.0
     },
     {
@@ -12430,7 +12442,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1036",
+      "source_location": "L1046",
       "weight": 1.0
     },
     {
@@ -14290,7 +14302,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1061",
+      "source_location": "L1071",
       "weight": 1.0
     },
     {
@@ -14302,7 +14314,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1156",
+      "source_location": "L1166",
       "weight": 1.0
     },
     {
@@ -14326,7 +14338,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1375",
+      "source_location": "L1385",
       "weight": 1.0
     },
     {
@@ -14338,7 +14350,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1415",
+      "source_location": "L1425",
       "weight": 1.0
     },
     {
@@ -14422,7 +14434,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L725",
+      "source_location": "L735",
       "weight": 1.0
     },
     {
@@ -14434,7 +14446,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L784",
+      "source_location": "L794",
       "weight": 1.0
     },
     {
@@ -14446,7 +14458,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L793",
+      "source_location": "L803",
       "weight": 1.0
     },
     {
@@ -14458,7 +14470,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L823",
+      "source_location": "L833",
       "weight": 1.0
     },
     {
@@ -14627,6 +14639,18 @@
       "context": "call",
       "source_file": "remote/build.gradle.kts",
       "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_youtube_tv_capture_adblock_test",
+      "target": "tools_youtube_tv_capture_adblock_test_overlay",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -25741,7 +25765,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1012",
+      "source_location": "L1022",
       "weight": 1.0
     },
     {
@@ -25752,7 +25776,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1050",
+      "source_location": "L1060",
       "weight": 1.0
     },
     {
@@ -25763,7 +25787,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1452",
+      "source_location": "L1462",
       "weight": 1.0
     },
     {
@@ -25774,7 +25798,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1486",
+      "source_location": "L1496",
       "weight": 1.0
     },
     {
@@ -25873,7 +25897,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L879",
+      "source_location": "L889",
       "weight": 1.0
     },
     {
@@ -25884,7 +25908,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L888",
+      "source_location": "L898",
       "weight": 1.0
     },
     {
@@ -25895,7 +25919,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L897",
+      "source_location": "L907",
       "weight": 1.0
     },
     {
@@ -25906,7 +25930,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L923",
+      "source_location": "L933",
       "weight": 1.0
     },
     {
@@ -25917,7 +25941,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L946",
+      "source_location": "L956",
       "weight": 1.0
     },
     {
@@ -25928,7 +25952,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L963",
+      "source_location": "L973",
       "weight": 1.0
     },
     {
@@ -25939,7 +25963,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L978",
+      "source_location": "L988",
       "weight": 1.0
     },
     {
@@ -27853,7 +27877,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L37",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -27864,7 +27888,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L38",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -27875,7 +27899,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L39",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
@@ -27886,18 +27910,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L40",
-      "weight": 1.0
-    },
-    {
-      "source": "tools_youtube_tv_capture_adblock_test",
-      "target": "tools_youtube_tv_capture_adblock_test_overlay",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "tools/youtube-tv-capture/adblock.test.mjs",
-      "source_location": "L41",
+      "source_location": "L52",
       "weight": 1.0
     },
     {
@@ -29514,7 +29527,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1169",
+      "source_location": "L1179",
       "weight": 1.0
     },
     {
@@ -29525,7 +29538,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1173",
+      "source_location": "L1183",
       "weight": 1.0
     },
     {
@@ -29536,7 +29549,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1210",
+      "source_location": "L1220",
       "weight": 1.0
     },
     {
@@ -29547,7 +29560,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1211",
+      "source_location": "L1221",
       "weight": 1.0
     },
     {
@@ -29558,7 +29571,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1217",
+      "source_location": "L1227",
       "weight": 1.0
     },
     {
@@ -29569,7 +29582,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1228",
+      "source_location": "L1238",
       "weight": 1.0
     },
     {
@@ -29580,7 +29593,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1242",
+      "source_location": "L1252",
       "weight": 1.0
     },
     {
@@ -29591,7 +29604,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1284",
+      "source_location": "L1294",
       "weight": 1.0
     },
     {
@@ -29602,7 +29615,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1318",
+      "source_location": "L1328",
       "weight": 1.0
     },
     {
@@ -30934,7 +30947,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L943",
+      "source_location": "L953",
       "weight": 1.0
     },
     {
@@ -30946,7 +30959,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L697",
+      "source_location": "L707",
       "weight": 1.0
     },
     {
@@ -30970,7 +30983,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "app/src/main/res/raw/userscripts.js",
-      "source_location": "L1013",
+      "source_location": "L1023",
       "weight": 1.0
     },
     {
@@ -31731,5 +31744,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "dc99a98182f724d8b9c9bc827da9f09755597348"
+  "built_at_commit": "7317c5f8775c94656d682b6bbcdd0d62580b017d"
 }

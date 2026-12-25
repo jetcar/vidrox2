@@ -637,6 +637,16 @@
       }
 
       try {
+        // The TV player's streaming transport also returns response envelopes
+        // and batches. Filter their payloads before the player unwraps them.
+        // Only follow known envelopes, not arbitrary fields or ad telemetry.
+        if (Array.isArray(r)) {
+          for (const entry of r) processApiResponse(entry);
+          return r;
+        }
+        processApiResponse(r.playerResponse);
+        processApiResponse(r.watchNextResponse);
+
         if (configRead("enableAdBlock")) {
           captureAdRangesFromPlayerResponse(r);
           stripAdsFromResponse(r);

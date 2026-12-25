@@ -150,9 +150,9 @@
     "semantic_hash": ""
   },
   "app/src/main/res/raw/userscripts.js": {
-    "mtime": 1798202661.215936,
-    "seen": 1798202691.248909,
-    "ast_hash": "02c386dd26cd07b19d9a277cdb4fc58c",
+    "mtime": 1798208916.8618312,
+    "seen": 1798208969.078644,
+    "ast_hash": "7de8f385874f1bdc4869c080d8ab40bd",
     "semantic_hash": ""
   },
   "assets/userscripts.js": {
@@ -624,9 +624,9 @@
     "semantic_hash": ""
   },
   "tools/youtube-tv-capture/adblock.test.mjs": {
-    "mtime": 1798202718.8143053,
-    "seen": 1798202790.1872976,
-    "ast_hash": "44c924eb34d6b9e6ca80da9414dabc9a",
+    "mtime": 1798208940.5640943,
+    "seen": 1798208969.0786915,
+    "ast_hash": "b0a679a7d9123f10f562c74290331b73",
     "semantic_hash": ""
   }
 }

@@ -62,8 +62,8 @@ android {
         applicationId = "com.jetcar.vidrox"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1007
-        versionName = "0.1.7"
+        versionCode = 1010
+        versionName = "0.1.10"
 
     }
 

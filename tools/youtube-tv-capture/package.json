@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "test": "node --test ./adblock.test.mjs",
     "capture": "node ./capture.mjs",
     "analyze": "node ./analyze.mjs",
     "ai-analyze": "node ./ai-analyze.mjs",

@@ -555,6 +555,12 @@
       scrubPlayerAds(r);
       forEachSectionList(r, filterAdsFromSectionList);
 
+      // Items paged into an existing row bypass the section-list walker.
+      const horizontalList = r?.continuationContents?.horizontalListContinuation;
+      if (Array.isArray(horizontalList?.items)) {
+        horizontalList.items = horizontalList.items.filter((item) => !item?.adSlotRenderer);
+      }
+
       // Sponsored reels in the shorts player queue.
       if (Array.isArray(r?.entries)) {
         r.entries = r.entries.filter(
@@ -776,10 +782,12 @@
     ].join(", ");
 
     function isAdUiVisible() {
-      const overlay = document.querySelector(AD_OVERLAY_SELECTORS);
-      if (!overlay) return false;
-      const rect = overlay.getBoundingClientRect();
-      return rect.width > 0 || rect.height > 0;
+      // Hidden attribution nodes can precede the currently visible ad UI.
+      for (const overlay of document.querySelectorAll(AD_OVERLAY_SELECTORS)) {
+        const rect = overlay.getBoundingClientRect();
+        if (rect.width > 0 || rect.height > 0) return true;
+      }
+      return false;
     }
 
     function clickSkipButton(adUiVisible) {

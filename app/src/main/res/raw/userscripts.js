@@ -806,13 +806,18 @@
       );
       for (const el of candidates) {
         const rect = el.getBoundingClientRect();
-        if (!rect.width && !rect.height) continue; // not visible
+        if (rect.width <= 0 || rect.height <= 0) continue;
+        if (el.disabled || el.closest('[disabled], [aria-disabled="true"], [hidden], [aria-hidden="true"]')) continue;
+        const style = window.getComputedStyle(el);
+        if (style.display === "none" || style.visibility === "hidden" || style.visibility === "collapse") continue;
 
-        for (const type of ["mousedown", "mouseup", "click"]) {
+        for (const type of ["mousedown", "mouseup"]) {
           el.dispatchEvent(
             new MouseEvent(type, { bubbles: true, cancelable: true })
           );
         }
+        if (typeof el.click === "function") el.click();
+        else el.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }));
         const enterKey = {
           key: "Enter",
           keyCode: 13,
@@ -822,7 +827,7 @@
         el.dispatchEvent(new KeyboardEvent("keydown", enterKey));
         el.dispatchEvent(new KeyboardEvent("keyup", enterKey));
         console.info(
-          "[vidrox] auto-clicked ad skip button:",
+          "[vidrox] attempted ad skip button click:",
           el.className || el.tagName
         );
         return true;
@@ -870,9 +875,6 @@
         if (adSkipTickCount % 4 === 0) patchBundledJsonReferences();
 
         if (!configRead("enableAdBlock")) return;
-        const video = document.querySelector("video");
-        if (!video || video.paused || !isFinite(video.currentTime)) return;
-
         const adUiVisible = isAdUiVisible();
         if (adUiVisible !== adUiWasVisible) {
           adUiWasVisible = adUiVisible;
@@ -880,6 +882,10 @@
         }
 
         if (clickSkipButton(adUiVisible)) return;
+        // A visible skip control remains actionable while playback is paused
+        // or the video element is being replaced. Only seeking needs a video.
+        const video = document.querySelector("video");
+        if (!video || video.paused || !isFinite(video.currentTime)) return;
         if (adUiVisible) skipDeclaredAdRange(video);
       } catch (err) {
         // Keep the watchdog alive no matter what.

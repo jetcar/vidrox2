@@ -5,7 +5,7 @@ import test from 'node:test';
 
 const source = readFileSync(new URL('../../app/src/main/res/raw/userscripts.js', import.meta.url), 'utf8');
 
-function client({ enabled = true, overlays = [] } = {}) {
+function client({ enabled = true, overlays = [], buttons = [], hasVideo = true } = {}) {
   const timers = [];
   const video = { paused: false, currentTime: 2, duration: 120 };
   class TestResponse {
@@ -23,14 +23,20 @@ function client({ enabled = true, overlays = [] } = {}) {
     document: {
       readyState: 'loading',
       addEventListener() {},
-      querySelector(selector) { return selector === 'video' ? video : overlays[0] ?? null; },
-      querySelectorAll(selector) { return selector.includes('ytlr-ad-attribution') ? overlays : []; },
+      querySelector(selector) { return selector === 'video' ? (hasVideo ? video : null) : overlays[0] ?? null; },
+      querySelectorAll(selector) {
+        if (selector.includes('ytlr-ad-attribution')) return overlays;
+        return buttons.filter(button => !button.contextOnly || selector.includes('ytlr-skip-button'));
+      },
     },
     addEventListener() {},
     setInterval(fn, delay) { timers.push({ fn, delay }); return timers.length; },
     clearInterval() {},
     Response: TestResponse,
     XMLHttpRequest: TestXHR,
+    MouseEvent: class { constructor(type) { this.type = type; } },
+    KeyboardEvent: class { constructor(type) { this.type = type; } },
+    getComputedStyle: element => ({ visibility: 'visible', display: 'block', ...element.style }),
   });
   vm.runInContext('window = globalThis', context);
   vm.runInContext(source, context);
@@ -51,6 +57,70 @@ const nextTile = { tileRenderer: { title: 'next ordinary video' } };
 const ad = { adSlotRenderer: { slotId: 'ad' } };
 const continuation = { continuationContents: { horizontalListContinuation: { items: [tile, ad, nextTile] } } };
 const overlay = (width, height) => ({ getBoundingClientRect: () => ({ width, height }) });
+function skipButton({ disabled = false, hidden = false, contextOnly = false } = {}) {
+  return {
+    disabled, contextOnly, style: {}, events: [],
+    getBoundingClientRect: () => ({ width: hidden ? 0 : 100, height: hidden ? 0 : 30 }),
+    getAttribute(name) { return name === 'aria-disabled' ? String(this.disabled) : null; },
+    closest() { return this.disabled ? this : null; },
+    dispatchEvent(event) { this.events.push(event.type); },
+    click() { this.events.push('click'); },
+  };
+}
+
+test('skip control is clicked while video is paused', () => {
+  const button = skipButton();
+  const app = client({ buttons: [button] });
+  app.video.paused = true;
+  app.tick();
+  assert.ok(button.events.includes('click'));
+});
+
+test('skip control is clicked before a video element is available', () => {
+  const button = skipButton();
+  client({ buttons: [button], hasVideo: false }).tick();
+  assert.ok(button.events.includes('click'));
+});
+
+test('disabled countdown control does not mask an enabled skip button', () => {
+  const countdown = skipButton({ disabled: true });
+  const button = skipButton();
+  client({ buttons: [countdown, button] }).tick();
+  assert.equal(countdown.events.length, 0);
+  assert.ok(button.events.includes('click'));
+});
+
+test('countdown is retried and clicked once it becomes enabled', () => {
+  const button = skipButton({ disabled: true });
+  const app = client({ buttons: [button] });
+  app.tick();
+  assert.equal(button.events.length, 0);
+  button.disabled = false;
+  app.tick();
+  assert.ok(button.events.includes('click'));
+});
+
+test('hidden controls are ignored', () => {
+  const zeroSize = skipButton({ hidden: true });
+  const invisible = skipButton();
+  invisible.style.visibility = 'hidden';
+  client({ buttons: [zeroSize, invisible] }).tick();
+  assert.equal(zeroSize.events.length + invisible.events.length, 0);
+});
+
+test('generic TV skip requires visible ad UI', () => {
+  const button = skipButton({ contextOnly: true });
+  client({ buttons: [button] }).tick();
+  assert.equal(button.events.length, 0);
+  client({ buttons: [button], overlays: [overlay(100, 30)] }).tick();
+  assert.ok(button.events.includes('click'));
+});
+
+test('disabled ad blocking never clicks skip', () => {
+  const button = skipButton();
+  client({ enabled: false, buttons: [button] }).tick();
+  assert.equal(button.events.length, 0);
+});
 
 test('JSON hook removes ads from a paginated row, preserving content and order', () => {
   const result = client().parse(continuation);

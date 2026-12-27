@@ -150,9 +150,9 @@
     "semantic_hash": ""
   },
   "app/src/main/res/raw/userscripts.js": {
-    "mtime": 1798208916.8618312,
-    "seen": 1798208969.078644,
-    "ast_hash": "7de8f385874f1bdc4869c080d8ab40bd",
+    "mtime": 1798362940.6970372,
+    "seen": 1798362947.6395998,
+    "ast_hash": "40ef25c428839ccf87712b5bd605decd",
     "semantic_hash": ""
   },
   "assets/userscripts.js": {
@@ -306,9 +306,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/release-drafter.yml": {
-    "mtime": 1795196046.530097,
-    "seen": 1795196276.6440244,
-    "ast_hash": "cdc309c789d68e1ee58971267cac477c",
+    "mtime": 1798208976.2072928,
+    "seen": 1798362947.6396608,
+    "ast_hash": "035f3ac0b2f990838c61800fbc6c8222",
     "semantic_hash": ""
   },
   "README.md": {
@@ -624,9 +624,9 @@
     "semantic_hash": ""
   },
   "tools/youtube-tv-capture/adblock.test.mjs": {
-    "mtime": 1798208940.5640943,
-    "seen": 1798208969.0786915,
-    "ast_hash": "b0a679a7d9123f10f562c74290331b73",
+    "mtime": 1798362905.6317015,
+    "seen": 1798362947.63965,
+    "ast_hash": "58fced897778e4ff87aa2b33ee267d46",
     "semantic_hash": ""
   }
 }
